@@ -12,7 +12,7 @@ This workshop is for hackers who  are novice-intermediate level in their knowled
 * Improve understanding of data objects in JS.
 
 ### Concepts
-* IIFE
+* [IIFE](iife)
 * Prototypal Inheritance
 * Currying
 * Variadic Functions
